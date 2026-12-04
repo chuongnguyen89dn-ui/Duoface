@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-04T15:01:01.684450+00:00",
+  "checked_at_utc": "2026-12-04T22:35:21.911755+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4565,
+  "total_actions_runs": 4566,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 80,
-      "success": 79,
+      "recent_runs": 81,
+      "success": 80,
       "failure": 0,
       "other": 1
     },
@@ -33,21 +33,25 @@
       "success": 1,
       "failure": 0,
       "other": 0
-    },
-    "QA186 owned pane layout signed integrated test package": {
-      "recent_runs": 1,
-      "success": 1,
-      "failure": 0,
-      "other": 0
     }
   },
   "latest_runs": [
     {
+      "id": 47439465845,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 202,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47439465845",
+      "created_at": "2026-12-04T22:35:12Z",
+      "head_sha": "8b061b51c1cb32d87fd7e80e32c3af0208897b5b"
+    },
+    {
       "id": 47360069541,
       "name": "DuoFace Actions status snapshot",
       "run_number": 201,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47360069541",
       "created_at": "2026-12-04T15:00:50Z",
       "head_sha": "cfa3e5e288990cbe54cac8f9db53f4f05751419e"
@@ -331,16 +335,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/45001207649",
       "created_at": "2026-11-22T08:05:57Z",
       "head_sha": "896f4e167e5a2792642b53ef0d3253717b769249"
-    },
-    {
-      "id": 44966509339,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 172,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/44966509339",
-      "created_at": "2026-11-22T00:25:03Z",
-      "head_sha": "70fb0ca452f3dcab3c42be0a7c2fbfa2b27550c5"
     }
   ]
 }
