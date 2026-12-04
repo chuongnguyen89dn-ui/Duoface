@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-03T05:12:41.467843+00:00",
+  "checked_at_utc": "2026-12-04T06:03:51.617962+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4563,
+  "total_actions_runs": 4564,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 78,
-      "success": 77,
+      "recent_runs": 79,
+      "success": 78,
       "failure": 0,
       "other": 1
     },
@@ -35,19 +35,29 @@
       "other": 0
     },
     "QA186 owned pane layout signed integrated test package": {
-      "recent_runs": 2,
+      "recent_runs": 1,
       "success": 1,
-      "failure": 1,
+      "failure": 0,
       "other": 0
     }
   },
   "latest_runs": [
     {
+      "id": 47278405617,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 200,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47278405617",
+      "created_at": "2026-12-04T06:03:41Z",
+      "head_sha": "0e5a0a68a6251eec426cb83452a9c4d7ab380bfd"
+    },
+    {
       "id": 47040880040,
       "name": "DuoFace Actions status snapshot",
       "run_number": 199,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47040880040",
       "created_at": "2026-12-03T05:12:31Z",
       "head_sha": "ec77a6d947078ed07c2d48037fb41c5269e31f5c"
@@ -331,16 +341,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/44940927728",
       "created_at": "2026-11-21T19:26:16Z",
       "head_sha": "a492d417c508f7045cd8164d669f22ed0538e72a"
-    },
-    {
-      "id": 44898699659,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 170,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/44898699659",
-      "created_at": "2026-11-21T11:21:15Z",
-      "head_sha": "d59ea964af234d56228f11c75b017fc84637a065"
     }
   ]
 }
