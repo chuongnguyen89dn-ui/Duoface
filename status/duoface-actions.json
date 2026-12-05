@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-05T04:27:31.388516+00:00",
+  "checked_at_utc": "2026-12-05T14:28:35.480341+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4567,
+  "total_actions_runs": 4568,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 82,
-      "success": 81,
+      "recent_runs": 83,
+      "success": 82,
       "failure": 0,
       "other": 1
     },
@@ -17,8 +17,8 @@
       "other": 0
     },
     "QA184 native Maps owner source-only verification (NO DEB)": {
-      "recent_runs": 11,
-      "success": 7,
+      "recent_runs": 10,
+      "success": 6,
       "failure": 4,
       "other": 0
     },
@@ -37,11 +37,21 @@
   },
   "latest_runs": [
     {
+      "id": 47530713876,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 204,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47530713876",
+      "created_at": "2026-12-05T14:28:24Z",
+      "head_sha": "0b02f17c9ae23a78b9d78d55be37d58ba6851aa9"
+    },
+    {
       "id": 47478732842,
       "name": "DuoFace Actions status snapshot",
       "run_number": 203,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47478732842",
       "created_at": "2026-12-05T04:27:21Z",
       "head_sha": "7fb6810ef5d9bc30e566a56049ca76464c70259f"
@@ -325,16 +335,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/45078154606",
       "created_at": "2026-11-22T22:31:04Z",
       "head_sha": "7fee6c15286142dc61b18c5764296f8c587217ad"
-    },
-    {
-      "id": 45043515403,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 174,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/45043515403",
-      "created_at": "2026-11-22T16:22:53Z",
-      "head_sha": "a7cdb0b22e15cd5954d5ec11aa6f13c5c43cf98d"
     }
   ]
 }
