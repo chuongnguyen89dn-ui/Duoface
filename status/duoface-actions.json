@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-06T04:00:16.848696+00:00",
+  "checked_at_utc": "2026-12-06T13:39:45.588427+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4570,
+  "total_actions_runs": 4571,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 85,
-      "success": 84,
+      "recent_runs": 86,
+      "success": 85,
       "failure": 0,
       "other": 1
     },
@@ -27,21 +27,25 @@
       "success": 1,
       "failure": 1,
       "other": 0
-    },
-    "QA187 Maps regression safety private signed integrated DEB (NO SILEO)": {
-      "recent_runs": 1,
-      "success": 1,
-      "failure": 0,
-      "other": 0
     }
   },
   "latest_runs": [
     {
+      "id": 47656259634,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 207,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47656259634",
+      "created_at": "2026-12-06T13:39:34Z",
+      "head_sha": "94341daad17cfe992dc7e38b696cbf326b564c63"
+    },
+    {
       "id": 47605999606,
       "name": "DuoFace Actions status snapshot",
       "run_number": 206,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/47605999606",
       "created_at": "2026-12-06T04:00:04Z",
       "head_sha": "f86322724e885b461a1356049572a049f59dde5c"
@@ -325,16 +329,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/45311373768",
       "created_at": "2026-11-24T02:18:15Z",
       "head_sha": "f0cfd768f933cc5c4a146d7bc869eba6887e4bff"
-    },
-    {
-      "id": 45198816644,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 177,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/45198816644",
-      "created_at": "2026-11-23T14:52:05Z",
-      "head_sha": "1d3655793f45a77baf83ea3c9f827041df90bf59"
     }
   ]
 }
