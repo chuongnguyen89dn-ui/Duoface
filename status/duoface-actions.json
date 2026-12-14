@@ -1,29 +1,39 @@
 {
-  "checked_at_utc": "2026-12-13T16:10:12.686313+00:00",
+  "checked_at_utc": "2026-12-14T06:30:53.281839+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4584,
+  "total_actions_runs": 4585,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 98,
-      "success": 97,
+      "recent_runs": 99,
+      "success": 98,
       "failure": 0,
       "other": 1
     },
     "QA189 private Maps and H1 signed DEB (NO SILEO)": {
-      "recent_runs": 2,
+      "recent_runs": 1,
       "success": 1,
-      "failure": 1,
+      "failure": 0,
       "other": 0
     }
   },
   "latest_runs": [
     {
+      "id": 49227577088,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 221,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/49227577088",
+      "created_at": "2026-12-14T06:30:42Z",
+      "head_sha": "4b49097a5276275dc070b370d7da9443b41093be"
+    },
+    {
       "id": 49132278253,
       "name": "DuoFace Actions status snapshot",
       "run_number": 220,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/49132278253",
       "created_at": "2026-12-13T16:10:03Z",
       "head_sha": "9eb9c51330025ecf57611b86e11d3ad5c1e4cc63"
@@ -307,16 +317,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/46221937684",
       "created_at": "2026-11-29T03:47:29Z",
       "head_sha": "3beff93bb40b43f23f690824ac29b8be905d2c84"
-    },
-    {
-      "id": 46198607344,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 191,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/46198607344",
-      "created_at": "2026-11-28T22:50:03Z",
-      "head_sha": "13fbf544b97618d9087e5a358aa552130bbca8cb"
     }
   ]
 }
