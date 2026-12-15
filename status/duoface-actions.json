@@ -1,29 +1,33 @@
 {
-  "checked_at_utc": "2026-12-14T06:30:53.281839+00:00",
+  "checked_at_utc": "2026-12-15T03:47:00.811806+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4585,
+  "total_actions_runs": 4586,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
-      "recent_runs": 99,
-      "success": 98,
+      "recent_runs": 100,
+      "success": 99,
       "failure": 0,
       "other": 1
-    },
-    "QA189 private Maps and H1 signed DEB (NO SILEO)": {
-      "recent_runs": 1,
-      "success": 1,
-      "failure": 0,
-      "other": 0
     }
   },
   "latest_runs": [
     {
+      "id": 49457730296,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 222,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/49457730296",
+      "created_at": "2026-12-15T03:46:47Z",
+      "head_sha": "d4a4617f458e101ed8613ed2ecddeb9f0053a922"
+    },
+    {
       "id": 49227577088,
       "name": "DuoFace Actions status snapshot",
       "run_number": 221,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/49227577088",
       "created_at": "2026-12-14T06:30:42Z",
       "head_sha": "4b49097a5276275dc070b370d7da9443b41093be"
@@ -307,16 +311,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/46267869292",
       "created_at": "2026-11-29T13:31:05Z",
       "head_sha": "00e7c34564cedc59cd5da2d448899dc93b29c332"
-    },
-    {
-      "id": 46221937684,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 192,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/46221937684",
-      "created_at": "2026-11-29T03:47:29Z",
-      "head_sha": "3beff93bb40b43f23f690824ac29b8be905d2c84"
     }
   ]
 }
