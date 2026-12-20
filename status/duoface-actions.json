@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-20T18:35:00.089272+00:00",
+  "checked_at_utc": "2026-12-20T22:32:14.018811+00:00",
   "repository": "chuongnguyen89dn-ui/Duoface",
-  "total_actions_runs": 4606,
+  "total_actions_runs": 4607,
   "counts_scope": "by_workflow counts are for latest 100 runs only",
   "by_workflow_recent": {
     "DuoFace Actions status snapshot": {
@@ -13,11 +13,21 @@
   },
   "latest_runs": [
     {
+      "id": 50689021549,
+      "name": "DuoFace Actions status snapshot",
+      "run_number": 243,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/50689021549",
+      "created_at": "2026-12-20T22:32:02Z",
+      "head_sha": "8673152c0be39b412beb7353eee222235fb5c8b7"
+    },
+    {
       "id": 50663951016,
       "name": "DuoFace Actions status snapshot",
       "run_number": 242,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/50663951016",
       "created_at": "2026-12-20T18:34:47Z",
       "head_sha": "a2f3e286c82870c09c3ba3b6199ae8e8c16458e3"
@@ -301,16 +311,6 @@
       "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/48355670113",
       "created_at": "2026-12-09T16:57:56Z",
       "head_sha": "5944e9e965992d227af7e8bd8b1470cba97caf27"
-    },
-    {
-      "id": 48215322914,
-      "name": "DuoFace Actions status snapshot",
-      "run_number": 213,
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/chuongnguyen89dn-ui/Duoface/actions/runs/48215322914",
-      "created_at": "2026-12-09T02:43:13Z",
-      "head_sha": "5ed460e9bf9b90feb2ebf103ab325162080fa1ef"
     }
   ]
 }
